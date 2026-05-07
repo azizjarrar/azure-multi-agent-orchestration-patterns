@@ -1,0 +1,13 @@
+{
+  "name": "concurrent-agents-example",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node concurrent_example.js"
+  },
+  "dependencies": {
+    "@azure/ai-projects": "^2.1.0",
+    "@azure/identity": "^4.13.1",
+    "dotenv": "^16.4.5"
+  }
+}
